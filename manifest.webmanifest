@@ -1,0 +1,23 @@
+{
+  "name": "Weather It",
+  "short_name": "Weather It",
+  "description": "A calm, private companion for PTSD and triggers: SOS calm, box breathing, grounding, a block game, unsent texts, promises to yourself and mood tracking.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#edf3f9",
+  "theme_color": "#2b5c8c",
+  "lang": "en",
+  "categories": ["health", "lifestyle", "medical"],
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ],
+  "shortcuts": [
+    {"name": "SOS calm", "short_name": "SOS", "url": "./#home", "icons": [{"src": "icons/icon-192.png", "sizes": "192x192"}]},
+    {"name": "Unsent texts", "short_name": "Unsent", "url": "./#vault", "icons": [{"src": "icons/icon-192.png", "sizes": "192x192"}]}
+  ]
+}
