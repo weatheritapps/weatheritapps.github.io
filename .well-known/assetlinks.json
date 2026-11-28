@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.weatheritapps.weatherit",
+        "sha256_cert_fingerprints": ["C7:80:40:AA:4E:AF:77:B0:7E:6F:66:04:07:50:B0:62:5A:FD:6F:45:E4:DF:21:90:6F:65:24:CB:99:F6:39:A9"]
+      }
+    }]
