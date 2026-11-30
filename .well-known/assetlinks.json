@@ -3,6 +3,6 @@
       "target": {
         "namespace": "android_app",
         "package_name": "io.github.weatheritapps.weatherit",
-        "sha256_cert_fingerprints": ["C7:80:40:AA:4E:AF:77:B0:7E:6F:66:04:07:50:B0:62:5A:FD:6F:45:E4:DF:21:90:6F:65:24:CB:99:F6:39:A9"]
+        "sha256_cert_fingerprints": ["C7:80:40:AA:4E:AF:77:B0:7E:6F:66:04:07:50:B0:62:5A:FD:6F:45:E4:DF:21:90:6F:65:24:CB:99:F6:39:A9","9E:18:6D:3D:68:CB:63:E0:66:F0:7C:1F:17:4E:B3:37:8C:1B:FA:BB:0F:86:1E:04:CF:FE:D2:FF:8E:B6:9D:1E"]
       }
     }]
